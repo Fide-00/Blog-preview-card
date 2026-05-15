@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog preview card</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --content-width: 260px;
+      }
+
+      body {
+        background-color: hsl(47, 88%, 63%);
+        font-family: Figtree;
+      }
+
+      .flex-container {
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .content-card {
+        width: 300px;
+        height: 400px;
+        background-color: hsl(0, 0%, 100%);
+        border-radius: 10px;
+        box-shadow: 5px 5px hsl(0, 0%, 7%);
+        border: 1px solid hsl(0, 0%, 7%);
+      }
+
+      .main-content {
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-flow: column nowrap;
+      }
+
+      #art {
+        width: var(--content-width);
+        border-radius: 10px;
+      }
+
+      .info {
+        width: var(--content-width);
+        display: flex;
+        flex-flow: column nowrap;
+        gap: 13px;
+      }
+
+      .tag {
+        display: inline;
+        align-self: flex-start;
+        border-radius: 4px;
+        color: hsl(0, 0%, 7%);
+        padding: 5px 7px;
+        font-size: 11px;
+        font-weight: 800;
+        background-color: hsl(47, 88%, 63%);
+        margin-top: 20px;
+      }
+
+      .date {
+        color: hsl(0, 0%, 7%);
+        font-size: 11px;
+        font-weight: 500;
+      }
+
+      .info h3 {
+        font-weight: 800;
+        color: hsl(0, 0%, 7%);
+      }
+
+      .info h3:hover {
+        color: hsl(47, 88%, 63%);
+        cursor: pointer;
+      }
+
+      .description {
+        color: hsl(0, 0%, 42%);
+        font-size: 12px;
+        font-weight: 500;
+      }
+
+      .profile {
+        width: var(--content-width);
+        display: flex;
+        flex-direction: row nowrap;
+        justify-content: flex-start;
+        align-items: center;
+        margin-top: 15px;
+      }
+
+      .profile img {
+        width: 25px;
+      }
+
+      .profile h5 {
+        font-weight: 800;
+        margin-left: 8px;
+        font-size: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="flex-container">
+      <div class="content-card">
+        <div class="main-content">
+          <img
+            src="images/illustration-article.svg"
+            alt="Abstract art"
+            id="art"
+          />
+
+          <div class="info">
+            <p class="tag">Learning</p>
+            <p class="date">Published 21 Dec 2023</p>
+
+            <h3>HTML & CSS foundations</h3>
+            <p class="description">
+              These langueages are the backbone of every website, defining
+              structure, content, and presentation.
+            </p>
+          </div>
+          <div class="profile">
+            <img src="images/image-avatar.webp" alt="Profile picture" />
+            <h5>Greg Hooper</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
